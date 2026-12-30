@@ -1,0 +1,5 @@
+[
+  {"query":"retry limit", "relevant":["retry.py"]},
+  {"query":"lease deadline", "relevant":["lease.py"]},
+  {"query":"time since launch", "relevant":["timer.py"]}
+]

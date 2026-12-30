@@ -1,0 +1,5 @@
+[
+  {"query": "reciprocal rank", "relevant": ["retrieval.py", "test_retrieval.py"]},
+  {"query": "can retry attempt", "relevant": ["demo.py"]},
+  {"query": "read tree", "relevant": ["retrieval.py", "test_retrieval.py"]}
+]

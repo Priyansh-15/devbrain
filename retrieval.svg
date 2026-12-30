@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="310" viewBox="0 0 1080 310" role="img">
+<title>Two queries find their target first. The third has no vocabulary in common with timer.py.</title>
+<rect x="0" y="0" width="1080" height="310" rx="16" fill="#0E1726"/>
+<rect x="34" y="28" width="9" height="23" rx="3" fill="#89B8FF"/>
+<text x="57" y="47" font-family="Inter,Arial,sans-serif" font-size="18" fill="#89B8FF" font-weight="700" text-anchor="start">CODE SEARCH    /    BM25</text>
+<text x="1044" y="47" font-family="ui-monospace,Consolas,monospace" font-size="18" fill="#9EADC4" font-weight="400" text-anchor="end">3 queries   ·   3 files</text>
+<path d="M34 74 L1046 74" stroke="#35465F" stroke-width="2" fill="none" />
+<text x="38" y="124" font-family="ui-monospace,Consolas,monospace" font-size="23" fill="#F5F8FF" font-weight="400" text-anchor="start">retry limit</text>
+<circle cx="340" cy="117" r="6" fill="#65E4BF"/>
+<path d="M353 117 L574 117" stroke="#65E4BF" stroke-width="2" fill="none" />
+<circle cx="584" cy="117" r="6" fill="#65E4BF"/>
+<text x="614" y="124" font-family="ui-monospace,Consolas,monospace" font-size="22" fill="#F5F8FF" font-weight="400" text-anchor="start">retry.py</text>
+<rect x="862" y="95" width="180" height="44" rx="10" fill="#182639"/>
+<text x="952" y="124" font-family="Inter,Arial,sans-serif" font-size="21" fill="#65E4BF" font-weight="700" text-anchor="middle">Rank 1</text>
+<text x="38" y="195" font-family="ui-monospace,Consolas,monospace" font-size="23" fill="#F5F8FF" font-weight="400" text-anchor="start">lease deadline</text>
+<circle cx="340" cy="188" r="6" fill="#65E4BF"/>
+<path d="M353 188 L574 188" stroke="#65E4BF" stroke-width="2" fill="none" />
+<circle cx="584" cy="188" r="6" fill="#65E4BF"/>
+<text x="614" y="195" font-family="ui-monospace,Consolas,monospace" font-size="22" fill="#F5F8FF" font-weight="400" text-anchor="start">lease.py</text>
+<rect x="862" y="166" width="180" height="44" rx="10" fill="#182639"/>
+<text x="952" y="195" font-family="Inter,Arial,sans-serif" font-size="21" fill="#65E4BF" font-weight="700" text-anchor="middle">Rank 1</text>
+<text x="38" y="266" font-family="ui-monospace,Consolas,monospace" font-size="23" fill="#F5F8FF" font-weight="400" text-anchor="start">time since launch</text>
+<circle cx="340" cy="259" r="6" fill="#FFD282"/>
+<path d="M353 259 L574 259" stroke="#FFD282" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+<circle cx="584" cy="259" r="6" fill="#FFD282"/>
+<text x="614" y="266" font-family="ui-monospace,Consolas,monospace" font-size="22" fill="#9EADC4" font-weight="400" text-anchor="start">timer.py</text>
+<rect x="862" y="237" width="180" height="44" rx="10" fill="#182639"/>
+<text x="952" y="266" font-family="Inter,Arial,sans-serif" font-size="21" fill="#FFD282" font-weight="700" text-anchor="middle">Miss</text>
+</svg>
