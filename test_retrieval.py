@@ -53,3 +53,13 @@ class RetrievalTest(unittest.TestCase):
                 target.write_text("example")
             (root / "large.py").write_text("z" * 256001)
             self.assertEqual(read_tree(root), {"src/x.java": "example"})
+
+    def test_ranking_evidence_is_independent_of_input_order(self):
+        from retrieval import report
+        docs = {"b.py": "submit", "a.py": "submit", "c.py": "finish"}
+        cases = [{"query": "submit", "relevant": ["a.py", "c.py"]}]
+        forward = report(Index(docs), cases, k=1)
+        backward = report(Index(dict(reversed(list(docs.items())))), cases, k=1)
+        self.assertEqual(forward, backward)
+        self.assertEqual(forward["queries"][0]["missed"], ["c.py"])
+        self.assertEqual((forward["recall"], forward["mrr"]), (0.5, 1.0))

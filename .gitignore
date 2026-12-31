@@ -1,0 +1,24 @@
+# Local settings and machine output
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+.idea/
+.vscode/
+private/
+.local/
+build/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+
+# Project data and generated files
+reports/
+indexes/

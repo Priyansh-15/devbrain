@@ -1,14 +1,22 @@
 # DevBrain
 
+[![DevBrain checks](https://github.com/Priyansh-15/devbrain/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/Priyansh-15/devbrain/actions/workflows/test.yml)
+
+[Start here](START_HERE.md) · [Architecture](ARCHITECTURE.md) · [Requirements and roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md)
+
 **Which files should a coding assistant read first?**
 
 A retry policy might live in a client, a service and a test. I want to know which of those files a search found, which it missed and whether a different retrieval method actually helped.
 
 DevBrain starts with a **local BM25 search engine and an evaluation CLI**. It runs offline with Python 3.10+ and the standard library. No keys, models or indexing service are required.
 
+> **Working now** · Local BM25 search and evaluation
+>
+> **Next build** · [Reproduce a miss on a pinned checkout](START_HERE.md)
+
 ![The lexical baseline finds retry.py and lease.py first. It misses timer.py.](retrieval.svg)
 
-[Search code](retrieval.py) · [Retrieval design](BLUEPRINT.md) · [Experiments](ROADMAP.md) · [Tests](test_retrieval.py)
+[Search code](retrieval.py) · [Retrieval design](BLUEPRINT.md) · [Tests](test_retrieval.py)
 
 ## Reproduce a deliberate miss
 
